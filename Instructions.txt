@@ -1,0 +1,23 @@
+This binary module only works on Windows platforms. It only works if the server you play on has the server addon enabled. To host your own server or use the addon in Single player, subscribe to the addon in Garry's Mod Workshop: http://steamcommunity.com/sharedfiles/filedetails/?id=282498239
+
+Instructions for placing the module:
+1. Download and install VC++ Redistributable for VS2012 from http://www.microsoft.com/en-us/download/details.aspx?id=30679, choose the 32-bit download (VSU_4\vcredist_x86.exe)
+2. Inside your Garry's Mod installation folder, browse to the folder garrysmod/lua/bin folder, for example: C:/Program Files (x86)/Steam/SteamApps/common/GarrysMod/garrysmod/lua/bin. If the bin folder does not exist, create it.
+3. Extract the files gmcl_flexposer_win32.dll, fp_face2.tracker and fp_haar.xml to this folder, so that you have:
+		GarrysMod/garrysmod/lua/bin/gmcl_flexposer_win32.dll
+		GarrysMod/garrysmod/lua/bin/fp_face2.tracker
+		GarrysMod/garrysmod/lua/bin/fp_haar.xml
+
+You can now use FlexPoser on any server with the FlexPoser server addon enabled. 
+Type !flexposer in-game to start configuring or run the console command fp_openmenu.
+You must have a webcam installed and plugged in to start tracking.
+
+Visit the website for up-to-date information and troubleshooting.
+Official website: http://flexposer.com/
+Report bugs here: http://facepunch.com/showthread.php?t=1407339
+
+FlexPoser is developed by Zhi Kang Shao.
+My website: http://zkshao.com/
+
+Face tracking is doing using the "FaceTracker" library by Jason Saragih.
+Jason Saragih's website: http://jsaragih.org/
